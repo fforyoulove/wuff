@@ -1,0 +1,641 @@
+body {
+  background: linear-gradient(180deg, #fdf2f8, #fce7f3, #fbcfe8);
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+/* SCREEN */
+.screen {
+  display: none;
+  width: 100%;
+  padding: 20px;
+}
+
+.screen.active {
+  display: block;
+}
+
+#screen5 {
+  overflow-y: auto;
+  justify-content: flex-start;
+  padding-top: 60px;
+}
+
+h1 {
+  margin-bottom: 40px;
+  color: #4a2c2a;
+}
+
+/* BUTTON AREA */
+.btn-group {
+  position: relative;
+  height: 160px;
+}
+
+button {
+  padding: 14px 28px;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#yesBtn {
+  background: #ff5f8a;
+  color: white;
+}
+
+#noBtn {
+  position: absolute;
+  background: #cccccc;
+}
+
+button {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(255,95,138,0.3);
+}
+
+button:active {
+  transform: scale(0.95);
+  background-color: #ff7aa2;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+#yesBtn:active,
+#openBtn:active,
+.next:active,
+#liattBtn:active {
+  background-color: #ff7aa2;
+}
+
+#noBtn:active,
+#noTryBtn:active,
+#gausahBtn:active {
+  background-color: #aaaaaa;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+.big {
+  font-size: 36px;
+  color: #ff4d6d;
+}
+
+.typing {
+  font-size: 24px;
+  white-space: pre-line;
+  min-height: 140px;
+}
+
+.photo {
+  width: 220px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.box {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  font-size: 22px;
+}
+
+.video {
+  width: 300px;
+  border-radius: 16px;
+}
+
+@keyframes shake {
+  0% { transform: translate(0); }
+  25% { transform: translate(-4px, 4px); }
+  50% { transform: translate(4px, -4px); }
+  75% { transform: translate(-4px, -4px); }
+  100% { transform: translate(0); }
+}
+
+.shake {
+  animation: shake 0.4s;
+}
+
+#tegaText {
+  margin-top: 20px;
+  color: #ff4d6d;
+  font-size: 16px;
+  display: none; /* ⬅️ PENTING */
+}
+
+#restartBtn {
+  margin-top: 30px;
+  background: #ff5f8a;
+  color: white;
+}
+
+#screen2 {
+  position: relative;
+  overflow: hidden;
+}
+
+/* MEDIA */
+.media {
+  margin-bottom: 20px;
+  z-index: 2;
+  position: relative;
+}
+
+.media-img {
+  width: 220px;
+  border-radius: 20px;
+}
+
+.media-video {
+  width: 260px;
+  border-radius: 20px;
+}
+
+/* LOVE BACKGROUND */
+.love-container {
+  pointer-events: none;
+}
+
+.love-container {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.love {
+  position: absolute;
+  bottom: -20px;
+  font-size: 16px;
+  animation: floatUp 6s linear infinite;
+  opacity: 0.8;
+}
+
+@keyframes floatUp {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-110vh);
+    opacity: 0;
+  }
+}
+
+/* 3 */
+.static-text {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.cat-img {
+  width: 200px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.choice-btn {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+#openBtn {
+  background: #ff5f8a;
+  color: white;
+}
+
+#noTryBtn {
+  background: #cccccc;
+}
+
+#screen4 {
+  position: relative;
+  overflow: hidden;
+}
+
+/* GIF */
+.gif-media {
+  width: 240px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 2;
+}
+
+/* TEXT BIAR GAK KEGEDEAN */
+.small-text {
+  font-size: 18px;
+  max-width: 320px;
+  margin: 0 auto 20px auto;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* SPARKLE CONTAINER */
+.sparkle-container {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* SPARKLE BULAT */
+.sparkle {
+  position: absolute;
+  border-radius: 50%;
+  animation: floatSparkle linear forwards;
+}
+
+@keyframes floatSparkle {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-120vh);
+    opacity: 0;
+  }
+}
+
+#screen5 {
+  position: relative;
+  overflow: hidden;
+}
+
+/* JUDUL */
+.screen5-title {
+  margin-bottom: 20px;
+  font-size: 22px;
+  z-index: 2;
+  position: relative;
+}
+
+/* BOX PUTIH */
+.love-box {
+  background: white;
+  width: 320px;
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  margin: 0 auto 20px auto;
+  line-height: 1.6;
+  font-size: 15px;
+  position: relative;
+  z-index: 2;
+
+  /* animation: boxFadeIn 0.8s ease forwards, floatBox 3s ease-in-out infinite; */
+}
+
+/* Animasi muncul */
+@keyframes boxFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+/* Floating halus */
+@keyframes floatBox {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+  100% { transform: translateY(0); }
+}
+
+/* BALON */
+.balloon-container {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  top: 0;
+  left: 0;
+}
+
+.balloon {
+  position: absolute;
+  bottom: -100px;
+  font-size: 30px;
+  animation: floatBalloon linear forwards;
+}
+
+@keyframes floatBalloon {
+  from {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to {
+    transform: translateY(-120vh);
+    opacity: 0;
+  }
+}
+
+/* BINTANG */
+.star-container {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.star {
+  position: absolute;
+  color: #ffd166;
+  animation: twinkle 2s ease-in-out infinite;
+}
+
+@keyframes twinkle {
+  0% { opacity: 0; transform: scale(0.8); }
+  50% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0; transform: scale(0.8); }
+}
+
+.credit {
+  position: fixed;
+  bottom: 35px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 12px;
+  color: rgba(0,0,0,0.5);
+  letter-spacing: 1px;
+  z-index: 999;
+  font-style: italic;
+}
+
+.credit {
+  animation: fadeCredit 2s ease forwards;
+  opacity: 0;
+}
+
+@keyframes fadeCredit {
+  to { opacity: 1; }
+}
+
+#screen8 {
+  animation: fadeFinal 1s ease forwards;
+}
+
+.final-gif {
+  width: 220px;
+  margin: 20px 0;
+  border-radius: 20px;
+}
+
+@keyframes fadeFinal {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* FOTO */
+.screen6-img {
+  width: 220px;
+  border-radius: 25px;
+  margin-bottom: 20px;
+  box-shadow: 0 15px 35px rgba(255, 105, 180, 0.3);
+  animation: floatImage 4s ease-in-out infinite;
+}
+
+/* TEXT */
+.screen6-text {
+  font-size: 18px;
+  max-width: 280px;
+  margin: 0 auto 25px;
+  line-height: 1.6;
+}
+
+/* FLOATING ANIMATION */
+@keyframes floatImage {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0px); }
+}
+
+.bg-hearts::before,
+.bg-hearts::after {
+  content: "💖 💕 💗 💓 💞";
+  position: absolute;
+  font-size: 24px;
+  animation: floatHearts 10s linear infinite;
+  opacity: 0.4;
+}
+
+.bg-hearts::after {
+  left: 60%;
+  animation-delay: 5s;
+}
+
+@keyframes floatHearts {
+  0% {
+    bottom: -50px;
+    transform: translateX(0);
+  }
+  100% {
+    bottom: 100%;
+    transform: translateX(-50px);
+  }
+}
+
+/* SCREEN 7 */
+#screen7 {
+  position: relative;
+  overflow: hidden;
+  background: transparent; /* no white background */
+}
+
+/* GIF BACKGROUND */
+.bg-gifs {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+}
+
+.gif-wrap {
+  position: absolute;
+  animation: floatSlow 12s ease-in-out infinite;
+}
+
+.gif-wrap img {
+  width: 120px;
+  opacity: 0.35;
+}
+
+/* POSISI + ROTATE SEKARANG DI WRAPPER */
+.gif-wrap:nth-child(1) {
+  top: 10%;
+  left: 5%;
+  transform: rotate(-15deg);
+}
+
+.gif-wrap:nth-child(2) {
+  top: 70%;
+  left: 15%;
+  transform: rotate(20deg);
+}
+
+.gif-wrap:nth-child(3) {
+  top: 30%;
+  right: 10%;
+  transform: rotate(-10deg);
+}
+
+.gif-wrap:nth-child(4) {
+  bottom: 15%;
+  right: 20%;
+  transform: rotate(15deg);
+}
+
+@keyframes floatSlow {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-25px); }
+  100% { transform: translateY(0); }
+}
+
+/* CONTENT */
+.screen7-content {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+/* FOTO COWOK */
+.boy-photo {
+  width: 240px;
+  border-radius: 30px;
+  margin-bottom: 25px;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+  animation: floatPhoto 4s ease-in-out infinite;
+}
+
+@keyframes floatPhoto {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+  100% { transform: translateY(0); }
+}
+
+.page5 {
+  overflow-y: auto;
+  height: auto;
+}
+/* TEXT */
+.screen7-text {
+  font-size: 19px;
+  max-width: 320px;
+  margin: 0 auto 30px;
+  line-height: 1.6;
+}
+
+/* ========================= */
+/* 📱 MOBILE RESPONSIVE */
+/* ========================= */
+@media (max-width: 480px) {
+
+  body {
+    overflow: auto;
+  }
+
+  #screen5 {
+    height: 100vh;
+    overflow-y: auto;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .typing {
+    font-size: 18px;
+    min-height: 100px;
+  }
+
+  .media-img,
+  .gif-media,
+  .screen6-img,
+  .boy-photo,
+  .final-gif {
+    width: 70%;
+    max-width: 260px;
+  }
+
+  .love-box {
+    width: 90%;
+    font-size: 14px;
+  }
+
+  .screen7-text {
+    font-size: 17px;
+  }
+
+  button {
+    font-size: 15px;
+    padding: 12px 22px;
+  }
+
+  .btn-row {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+  }
+
+  .bg-gifs img {
+    opacity: 0.25; /* biar gak terlalu rame di hp */
+  }
+
+  .gif-wrap img {
+    width: 100px; /* sedikit lebih kecil biar ga ganggu */
+  }
+
+  .gif-wrap:nth-child(1) {
+    top: 5%;
+    left: 2%;
+  }
+
+  .gif-wrap:nth-child(2) {
+    top: 75%;
+    left: 5%;
+  }
+
+  .gif-wrap:nth-child(3) {
+    top: 20%;
+    right: 2%;
+  }
+
+  .gif-wrap:nth-child(4) {
+    bottom: 10%;
+    right: 5%;
+  }
+
+  .gif-wrap:nth-child(5) {
+    top: 60%;
+    left: 70%;
+  }
+
+}
